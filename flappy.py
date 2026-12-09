@@ -2,8 +2,8 @@ import pygame, random, time
 from pygame.locals import *
 
 #VARIABLES
-SCREEN_WIDHT = 400
-SCREEN_HEIGHT = 600
+SCREEN_WIDHT = 2000
+SCREEN_HEIGHT = 1200
 SPEED = 20
 GRAVITY = 2.5
 GAME_SPEED = 15
@@ -14,7 +14,8 @@ GROUND_HEIGHT= 100
 PIPE_WIDHT = 80
 PIPE_HEIGHT = 500
 
-PIPE_GAP = 150
+PIPE_GAP = 200
+
 
 wing = 'assets/audio/wing.wav'
 hit = 'assets/audio/hit.wav'
